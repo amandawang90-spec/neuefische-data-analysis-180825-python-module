@@ -1,3 +1,8 @@
+
+# 🖥️ Operating Systems & The Terminal: Student Handout
+
+
+
 ## 📖 A Quick Story Before We Begin
 
 Let’s say you’re trying to fix a problem on your computer. A program isn’t opening, and your desktop is frozen. You’re clicking around—nothing works. You search online, and someone says, *"Just open the terminal and run this command."*
