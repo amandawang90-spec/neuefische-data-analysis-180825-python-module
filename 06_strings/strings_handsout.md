@@ -14,7 +14,7 @@ sentence = "Python is fun!"
 
 Strings can contain **letters**, **numbers**, **symbols**, **spaces** — anything you type inside quotes (`' '` or `" "`).
 
-.
+
 
 ---
 
