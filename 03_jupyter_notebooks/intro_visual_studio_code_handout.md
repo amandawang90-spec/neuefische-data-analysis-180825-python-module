@@ -75,13 +75,13 @@ Visual Studio Code (VS Code) is a powerful, free code editor used by millions wo
 - Learn to use Git integration inside VS Code to track changes and collaborate with others
 - Customize themes and keyboard shortcuts to make VS Code truly yours
 
-##🎉 Fun Fact
+## 🎉 Fun Fact
 
 Did you know?
 VS Code was built using web technologies like JavaScript and TypeScript!
 It’s basically a powerful web app that runs on your desktop — pretty cool for a “code editor,” right?
 
-##❤️ Why You’ll Love VS Code
+## ❤️ Why You’ll Love VS Code
 
 VS Code makes coding easier, faster, and more fun by giving you powerful tools in one simple app. Whether you’re writing a quick script or building a big project, VS Code adapts to your needs and helps you focus on what matters most:
 writing great code.
