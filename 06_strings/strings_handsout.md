@@ -21,7 +21,7 @@ message = "Hello, Ada!"
 
 ```
 
-Now, Pip had a message stored in a **variable** called `message`. That bottle could now be **passed**, **read**, or even **changed**before being delivered.
+Now, Pip had a message stored in a **variable** called `message`. That bottle could now be **passed**, **read**, or even **changed** before being delivered.
 
 ---
 
