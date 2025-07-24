@@ -126,8 +126,7 @@ for item in backpack:
 🧳 Output:
 
 ```
-makefile
-CopyEdit
+
 Packed: flashlight
 Packed: energy bar
 Packed: water bottle
