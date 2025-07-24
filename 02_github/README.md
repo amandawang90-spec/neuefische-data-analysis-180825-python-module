@@ -1,21 +1,22 @@
-## GIT
+# 🚀 Git & GitHub Guide & Exercises
 
 -------------------------------------
 
 
-## What is GitHub?
+## 🧐 What is GitHub?
 
-- Collaborate effectively online based on git (see below)
-- Open-source community and contribution
-- Follow others, find and star interesting repositories
-- Show others what you did, invite to collaborate and collaborate yourself
-- Demonstrate that you are actively working on projects
-- Learn from code
+GitHub is a platform that lets you:
 
+- 🤝 Collaborate effectively online using Git
+- 🌍 Contribute to open-source projects
+- ⭐ Follow developers, discover, and star repositories
+- 📢 Showcase your work and invite collaboration
+- 📈 Demonstrate your active projects and skills
+- 📚 Learn by exploring others’ code
+Learn more:
+Watch this video introduction to Git & GitHub:
+[![Watch the video](https://img.youtube.com/vi/EVe3UBGEc_s/0.jpg)](https://www.youtube.com/watch?v=EVe3UBGEc_s)
 
- If you want to learn more about git & GitHub, you can watch this video.
-
-https://www.youtube.com/watch?v=EVe3UBGEc_s
 
 
 
