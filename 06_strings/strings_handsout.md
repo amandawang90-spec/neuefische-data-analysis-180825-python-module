@@ -44,6 +44,7 @@ Now, Pip had a message stored in a **variable** called `message`. That bottle
 - We use strings to communicate in code
 - We store text in variables so we can pass it around
 
+---
 
 ## 🔍 Warm-Up Question
 
