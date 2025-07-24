@@ -138,15 +138,6 @@ water bottle → 1
 
 ---
 
-## 🧪 Your Turn: Rolo’s Updated Inventory
-
-1. Create a dictionary called `bag` with `"hat": 1` and `"book": 2`.
-2. Add `"binoculars"` with value 1.
-3. Update the number of books to 3.
-4. Delete the hat.
-5. Print every item and its quantity using a loop.
-
----
 
 ## 🚀 Why This Matters
 
