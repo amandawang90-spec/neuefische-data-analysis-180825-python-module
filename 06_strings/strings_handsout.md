@@ -1,5 +1,22 @@
 # 🐍✨ **Introduction to Python Strings: Student Handout**
 
+
+
+
+## 🔍 Warm-Up Question
+
+> What do you think this prints?
+> 
+> 
+> ```python
+> 
+> print("Python" + "Rocks")
+> 
+> ```
+> 
+
+Take a guess! 🧠 Don’t worry if you’re not sure — we’ll learn how it works in class. 😊
+
 ## 📚 What Are Strings?
 In Python, a **string** is a sequence of characters — basically, **any text** you want to work with.
 
