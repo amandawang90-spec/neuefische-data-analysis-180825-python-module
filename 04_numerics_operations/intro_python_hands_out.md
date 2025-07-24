@@ -115,4 +115,4 @@ Understanding variables and numeric operations is the foundation of programming.
 ## 🎉 Fun Fact
 
 - 🐍 Python was named after the British comedy group **Monty Python**, not the snake! Its creator, Guido van Rossum, wanted a name that was short, unique, and slightly mysterious — and also fun! 😄
-- Python's logo features **two snakes** coiled in opposite directions, representing the language’s flexibility and dual nature — easy for beginners but powerful for experts! 🐍🐍
+- Python's logo features **two snakes** coiled in opposite directions represent the language’s flexibility and dual nature — easy for beginners but powerful for experts! 🐍🐍
