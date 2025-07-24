@@ -133,8 +133,6 @@ Triple quotes are handy for writing **paragraphs** or **multi-line text**!
 ## 🧵 Examples in Action
 
 ```python
-python
-CopyEdit
 message = "Hello, World!"
 
 print(message[7])          # 'W' 🧷 - character at index 7
