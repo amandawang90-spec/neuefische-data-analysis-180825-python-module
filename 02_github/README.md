@@ -20,81 +20,109 @@ Watch this video introduction to Git & GitHub:
 
 
 
-# Exercise 1
+# 🚀 Git & GitHub Guide & Exercises
 
-## Using Git with Remote Repository
+## 📝 Exercise 1: Using Git with a Remote Repository
 
-- Create and clone new repo on your local machine
-- Create new branch
-- Commit and push changes to new branch
-- Open a pull request (pr)
-- Review code and approve pull request
-- Merge branch into main / Deal with merge conflicts (if one occurs)
-- Synchronize branches (check if everything is up to date)
-- Open a pull request, approve and merge
-
-
-# Exercise 2
-
-## Let’s work in pairs.
-
-##### New Repo
-- ***ONE:*** creates new public repo on github with README.md, .gitignore, and Licence (MIT)
-- Invites partner as collaborator
-- ***BOTH:*** Clone it to your machine
-#### New Branches
-- ***BOTH:*** create and switch to a new branch locally: git switch -c <new_branch>
-- ***BOTH:*** Make some changes! Create a new file and add, commit your change
-- ***BOTH:*** Push a local branch to a new remote branch. Use: git push --set-upstream origin <branch_name>
-#### Open Pull Request
-- ***ONE:*** opens pull request and adds partner as reviewer
-#### Code Review
-- ***TWO:*** reviews changes and approves pull request
+- 🆕 Create and clone a new repository on your local machine
+- 🌿 Create a new branch
+- 💾 Commit and push changes to the new branch
+- 📬 Open a Pull Request (PR)
+- 👀 Review code and approve the pull request
+- 🔀 Merge the branch into the main branch
+    - ⚠️ Handle merge conflicts if they occur
+- 🔄 Synchronize branches (make sure everything is up to date)
+- 🔁 Open, approve, and merge pull requests as needed
 
 
+## 🤝 Exercise 2: Let’s Work in Pairs
 
+### Step 1: New Repository Setup
 
-#### Merge Branch
-***ONE:*** merges approved pull request into main branch and deletes remote branch
-#### Syncing Branches Locally
-- Now branch of TWO will be behind main branch
-- Switch to main branch: git switch main
-- pull changes: git pull
-- switch to your branch: git switch <branch_name>
-- merge new changes from main branch in your branch: git merge main
-- add commit message (vim will open automatically) if necessary and push again
+- 👤 **ONE:** Creates a new public repo on GitHub with:
+    - 📄 README.md
+    - 🚫 .gitignore
+    - 📜 MIT License
+- 🙋 Invites partner as collaborator
+- 👥 **BOTH:** Clone the repo to your machines
 
+### Step 2: Working with Branches
 
-```python
-# Merging should be done with the person who did pull request
-```
-```python
-- Notes: git push -u origin <branch_name>
-```
-# Exercise 3
+- 🔧 **BOTH:** Create and switch to a new branch locally:
+    
+    ```bash
+    git switch -c <new_branch>
+    ```
+    
+- ✍️ **BOTH:** Make some changes! Create a new file, then add and commit your change:
+    
+    ```bash
+    git add .
+    git commit -m "Your commit message"
+    ```
+    
+- 📤 **BOTH:** Push your local branch to a new remote branch:
+    
+    ```bash
+    git push --set-upstream origin <branch_name>
+    ```
+    
 
-#### Second pull request
-- TWO: opens pull request for his branch
-- ONE: reviews changes and approves pull request
-- TWO: merges approved pull request into main branch and deletes remote branch
-- Last but not least..
+### Step 3: Pull Request & Code Review
 
-- BOTH: switch to main branch locally and pull changes
+- 👤 **ONE:** Opens a pull request and adds partner as a reviewer
+- 👥 **TWO:** Reviews the changes and approves the pull request
 
+### Step 4: Merge Branch
 
-```python
-## Reflection Questions
+- 👤 **ONE:** Merges the approved pull request into the main branch and deletes the remote branch
 
+### Step 5: Syncing Branches Locally
 
-```
+- 🔄 The branch of **TWO** will now be behind the main branch
+- 🔄 Sync changes:
+    
+    ```bash
+    git switch main
+    git pull
+    git switch <branch_name>
+    git merge main
+    
+    ```
+    
+- 📝 Add a commit message if necessary (vim will open automatically) and push changes again:
+    
+    ```bash
+    git push -u origin <branch_name>
+    ```
+    
 
+> ⚠️ Note: Merging should be done by the person who opened the pull request.
+> 
 
-## Resources
+---
 
-- Git Basics - https://www.youtube.com/watch?v=_OZVJpLHUaI
+## 🔄 Exercise 3: Second Pull Request (Role Swap)
 
-- Reference Manual - https://www.git-scm.com/docs
+- 👤 **TWO:** Opens a pull request for their branch
+- 👤 **ONE:** Reviews and approves the pull request
+- 👤 **TWO:** Merges the approved pull request into the main branch and deletes the remote branch
+- 👥 **BOTH:** Switch to the main branch locally and pull the latest changes
 
-- Pro Git Book - https://www.git-scm.com/book/en/v2
+---
 
+## 🤔 Reflection Questions
 
+- What challenges did you encounter while collaborating using Git and GitHub?
+- How did you resolve any merge conflicts?
+- What did you learn from reviewing your partner’s code?
+- How do branches help improve collaboration?
+- What best practices will you adopt when working with Git and GitHub?
+
+---
+
+## 📚 Resources
+
+- 🎥 Git Basics Video: https://www.youtube.com/watch?v=_OZVJpLHUaI
+- 📖 Official Git Reference Manual: https://www.git-scm.com/docs
+- 📘 Pro Git Book (Online): https://www.git-scm.com/book/en/v2
