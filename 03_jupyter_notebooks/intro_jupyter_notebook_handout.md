@@ -1,4 +1,4 @@
-📓 Introduction to Jupyter Notebooks: Student Handout
+# 📓 Introduction to Jupyter Notebooks: Student Handout
 
 Imagine you’re a scientist 🧪 working in a lab. Your job is to run experiments, collect data, and figure out what it all means. To stay organized, you use a lab notebook where you:
 
