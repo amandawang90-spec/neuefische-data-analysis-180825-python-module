@@ -59,7 +59,8 @@ Visual Studio Code (VS Code) is a powerful, free code editor used by millions wo
 
 
 
-##🚀 How to Get Started
+
+## 🚀 How to Get Started
 
 - Download and install VS Code from code.visualstudio.com
 - Open VS Code and explore the interface
