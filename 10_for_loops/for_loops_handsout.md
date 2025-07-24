@@ -33,7 +33,6 @@ A **for loop** in Python lets you:
 ## 🧪 Example: Checking Backpack Items
 
 ```python
-python
 
 backpack = ["map", "flashlight", "energy bar", "water bottle"]
 
@@ -95,8 +94,7 @@ for i in range(5):
 🖨️ Output:
 
 ```
-vbnet
-CopyEdit
+
 Step 0
 Step 1
 Step 2
