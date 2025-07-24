@@ -116,3 +116,39 @@ Understanding variables and numeric operations is the foundation of programming.
 
 - 🐍 Python was named after the British comedy group **Monty Python**, not the snake! Its creator, Guido van Rossum, wanted a name that was short, unique, and slightly mysterious — and also fun! 😄
 - Python's logo features **two snakes** coiled in opposite directions represent the language’s flexibility and dual nature — easy for beginners but powerful for experts! 🐍🐍
+
+
+---
+
+## 🧘‍♂️ The Zen of Python
+
+You can see the guiding principles behind Python by running this in your Python console:
+
+```python
+import this
+```
+
+Or here’s the full text with emojis for fun:
+
+```
+🐍 Beautiful is better than ugly.
+✨ Explicit is better than implicit.
+🔍 Simple is better than complex.
+⚖️ Complex is better than complicated.
+📏 Flat is better than nested.
+🔄 Sparse is better than dense.
+🧩 Readability counts.
+🚀 Special cases aren't special enough to break the rules.
+⏳ Although practicality beats purity.
+⚠️ Errors should never pass silently.
+👂 Unless explicitly silenced.
+🔧 In the face of ambiguity, refuse the temptation to guess.
+🤝 There should be one — and preferably only one — obvious way to do it.
+🛤️ Although that way may not be obvious at first unless you're Dutch.
+🐢 Now is better than never.
+⏰ Although never is often better than *right* now.
+📚 If the implementation is hard to explain, it's a bad idea.
+🧠 If the implementation is easy to explain, it may be a good idea.
+🏆 Namespaces are one honking great idea — let's do more of those!
+
+```
